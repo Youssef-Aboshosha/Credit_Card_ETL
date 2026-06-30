@@ -1,0 +1,226 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Source_Data"
+  DTS:DTSID="{1584ADF4-3DF0-4816-B3BE-D75A06E93199}"
+  DTS:CreationName="FLATFILE">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:Format="Delimited"
+      DTS:LocaleID="1033"
+      DTS:HeaderRowDelimiter="_x000D__x000A_"
+      DTS:ColumnNamesInFirstDataRow="True"
+      DTS:RowDelimiter=""
+      DTS:TextQualifier="None"
+      DTS:CodePage="65001"
+      DTS:ConnectionString="D:\Credit Card Project\stg_test.txt">
+      <DTS:FlatFileColumns>
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="135"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_trans_date_trans_time"
+          DTS:DTSID="{C6939DC3-50FB-49FC-AB2B-4B4AE61C5C15}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="20"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_cc_num"
+          DTS:DTSID="{F9539C30-E062-44A6-897B-5054D499F54B}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="250"
+          DTS:DataType="130"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_merchant"
+          DTS:DTSID="{25AF1240-0DC3-434A-9646-5C60CE527D4E}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="250"
+          DTS:DataType="130"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_category"
+          DTS:DTSID="{5800A8BC-6857-4202-A1E9-A44A4A1912F6}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="131"
+          DTS:DataPrecision="10"
+          DTS:DataScale="2"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_amt"
+          DTS:DTSID="{E1A4A60D-396F-4BD0-AE36-70B08ABF5370}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="50"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_first"
+          DTS:DTSID="{7FAAC61D-B49B-472B-89A6-0AFC420E28ED}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="50"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_last"
+          DTS:DTSID="{C84F1E49-4D12-4061-BB61-F1464253B6D0}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="1"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_gender"
+          DTS:DTSID="{049ED071-A0A6-4D97-9D04-456F7A5D78E4}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="100"
+          DTS:DataType="130"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_street"
+          DTS:DTSID="{67013873-BB35-46CC-A586-7BFE5CD8674C}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="50"
+          DTS:DataType="130"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_city"
+          DTS:DTSID="{FC09BD22-1625-4EA4-AA17-BB564EFC7D16}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="2"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_state"
+          DTS:DTSID="{0D17A280-A9E7-490C-A445-88941BDB4A42}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="10"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_zip"
+          DTS:DTSID="{C9FFFD87-C6BD-4A35-8719-C82CFCEE3F42}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="131"
+          DTS:DataPrecision="9"
+          DTS:DataScale="6"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_lat"
+          DTS:DTSID="{D25A2D32-5093-4696-80B0-0EF2E3B81B27}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="131"
+          DTS:DataPrecision="9"
+          DTS:DataScale="6"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_long"
+          DTS:DTSID="{F29FEE71-5C91-4AE7-B892-1C1C1B20512B}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="3"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_city_pop"
+          DTS:DTSID="{15A7AAB0-C2AF-495D-88EF-D725F7C158BA}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="250"
+          DTS:DataType="130"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_job"
+          DTS:DTSID="{D3B20947-F5BA-42E5-BCD0-49B5A5EC3560}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="133"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_dob"
+          DTS:DTSID="{5C1D1EDC-6D43-42C3-BC6D-066250379672}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:MaximumWidth="100"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_trans_num"
+          DTS:DTSID="{65CF44D8-A19E-449F-A284-1C3201F5F98B}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="20"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_unix_time"
+          DTS:DTSID="{2AC0E319-D0B0-4A5A-9916-B21B9DAF5004}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="131"
+          DTS:DataPrecision="9"
+          DTS:DataScale="6"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_merch_lat"
+          DTS:DTSID="{27556F67-97B9-4102-A540-1B5B338E369B}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="131"
+          DTS:DataPrecision="9"
+          DTS:DataScale="6"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_merch_long"
+          DTS:DTSID="{EE3D9103-A8CD-407B-A2DD-9735E08135CC}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x002C_"
+          DTS:DataType="11"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_is_fraud"
+          DTS:DTSID="{67E7EFFC-0C21-4624-9040-167428FCB3F1}"
+          DTS:CreationName="" />
+        <DTS:FlatFileColumn
+          DTS:ColumnType="Delimited"
+          DTS:ColumnDelimiter="_x000D__x000A_"
+          DTS:MaximumWidth="10"
+          DTS:DataType="129"
+          DTS:TextQualified="True"
+          DTS:ObjectName="stg_merch_zipcode"
+          DTS:DTSID="{99E2D4A3-78B1-4CD3-8C26-85DC30C2DBC6}"
+          DTS:CreationName="" />
+      </DTS:FlatFileColumns>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

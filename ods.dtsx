@@ -1,0 +1,2518 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="6/29/2026 4:01:10 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-QQGTSTV"
+  DTS:CreatorName="DESKTOP-QQGTSTV\Youssef"
+  DTS:DTSID="{8EDF7990-792D-4016-BCB3-39AC9E99E6CC}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="39"
+  DTS:VersionGUID="{EB13F472-D51B-4FB4-B514-DCD7BD9A61B0}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{2FCE0AE5-023D-4937-A6F4-68FCD24B8AA8}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Credit Card Project\credit_card_transactions.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Unnamed  0"
+              DTS:DTSID="{7BCA0D36-D8CF-4AD1-A554-17B9551FD229}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="trans_date_trans_time"
+              DTS:DTSID="{D07E8701-F73F-4CAA-9F61-EDC51C47D82B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="cc_num"
+              DTS:DTSID="{326B99B7-C0C5-4AE0-A668-FDC1D60E42DA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merchant"
+              DTS:DTSID="{A155CF61-B7EE-465C-939F-79D79D3DFFBD}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="category"
+              DTS:DTSID="{67FA2DCE-C99C-496F-9013-004E38A316C3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="amt"
+              DTS:DTSID="{F630DC4A-83CD-441C-9393-D038BBED952E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="first"
+              DTS:DTSID="{8BA20F6F-78E1-48E6-8479-B0800E9ABA39}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="last"
+              DTS:DTSID="{659DC2F6-5223-4BCF-A24C-2441D89397A2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="gender"
+              DTS:DTSID="{7C37BCE7-8480-46DD-998D-CA73B21191AF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="street"
+              DTS:DTSID="{E81AB93E-FB42-49A0-85B2-230206064208}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="city"
+              DTS:DTSID="{BDFC7E12-6884-4D37-899B-1C08363C81A7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="state"
+              DTS:DTSID="{72FACE54-65FF-4398-81F7-6139E37F0258}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="zip"
+              DTS:DTSID="{7EE6ADC8-5C26-4C2F-91A9-7421158649D2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="lat"
+              DTS:DTSID="{0C0D5762-6315-48BC-959B-17AA6A7144A5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="long"
+              DTS:DTSID="{B0B93CC9-B760-4D1D-8F68-8E7956BB1712}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="city_pop"
+              DTS:DTSID="{AAFBF3C4-7FFE-4A33-98F9-432389913452}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job"
+              DTS:DTSID="{BB077E6A-09ED-45B0-A2D0-4338F020EA46}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="dob"
+              DTS:DTSID="{E62C459F-1AF4-42CE-8473-83B7B76DD053}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="trans_num"
+              DTS:DTSID="{AD3213D8-5D14-4730-A3F0-D8B7A2869CC6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="unix_time"
+              DTS:DTSID="{2014DD97-E0C7-4768-B3B7-A2DCBC8D999B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_lat"
+              DTS:DTSID="{DA0C1BE5-1124-41B6-988B-500A021E5EEF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_long"
+              DTS:DTSID="{01B943BE-0D7A-4B37-AFBA-7B2F8AB42D30}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_fraud"
+              DTS:DTSID="{C8FC1013-FCD1-4FCF-96DC-CFD0BDFEFE71}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_zipcode"
+              DTS:DTSID="{2D42E3AB-16D8-4408-9E52-1E39CC259E03}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{0DE658F1-B161-46FB-9480-A21E57B46DBB}"
+      DTS:ObjectName="Flat File Connection Manager 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Credit Card Project\credit_card_transactions.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Unnamed  0"
+              DTS:DTSID="{7EB68E5E-BF49-40BE-B725-4E1F301752C6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="trans_date_trans_time"
+              DTS:DTSID="{F9483D9D-AEA9-4CE5-A04B-02155C1800CA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="cc_num"
+              DTS:DTSID="{06DD8FDA-0590-4D2A-987C-682715564FD4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merchant"
+              DTS:DTSID="{A9A1AA6E-103C-470F-8874-F13085C7C3BB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="category"
+              DTS:DTSID="{1C31DF6A-A235-4338-8531-79F5686F4A68}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="amt"
+              DTS:DTSID="{BB3F39C6-3303-4B2A-B61A-120F299A320C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="first"
+              DTS:DTSID="{5BA6A1E0-08C4-4506-9FC4-E0A5B0C60FBB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="last"
+              DTS:DTSID="{0F0131F0-E519-4C47-A192-3B58543185C8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="gender"
+              DTS:DTSID="{B8164787-EBC8-4791-B7B6-FDF7A7D75AB9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="street"
+              DTS:DTSID="{D416C759-6E22-4D0F-A34B-0EFA182A7E6F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="city"
+              DTS:DTSID="{5BF1E9BC-A80D-48BD-9978-20E42BAB6EDB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="state"
+              DTS:DTSID="{B89F5B78-23AA-49D0-A2A7-2BD4E87D1899}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="zip"
+              DTS:DTSID="{5B373B39-D63E-4461-A5EC-1089D2D7E1AE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="lat"
+              DTS:DTSID="{26336796-E66B-4406-A029-79991628B153}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="long"
+              DTS:DTSID="{29D948C9-B7B8-492F-A017-D2A6B6FB8C10}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="city_pop"
+              DTS:DTSID="{4870D35F-1E16-4437-AD67-37156F9E4357}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job"
+              DTS:DTSID="{FE061E04-B9D5-4397-AFA5-FBB3378DED83}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="dob"
+              DTS:DTSID="{61660504-166C-49B6-898C-BA7FBF217D71}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="trans_num"
+              DTS:DTSID="{53402225-FD9A-44B8-B5D2-67546FCFD0DB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="unix_time"
+              DTS:DTSID="{B23D2644-5F28-4D98-ABDC-3C588FED6A08}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_lat"
+              DTS:DTSID="{85D4A5B0-7E8C-43DA-8063-7EF679264D8F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_long"
+              DTS:DTSID="{FB92B44B-D2FE-472B-BD91-61C50DA3231C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_fraud"
+              DTS:DTSID="{C2EBD454-5841-461F-A349-D175EFBA2AF6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="merch_zipcode"
+              DTS:DTSID="{A9D4BEA7-0E93-4E09-9C28-2A81A9BFC69F}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{615BCF7E-E983-4D67-885B-76CEEA226B4B}"
+      DTS:ObjectName="Flat File Connection Manager 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Credit Card Project\tester.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="302"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Flat File Source Error Output Column"
+              DTS:DTSID="{3D52E206-9286-488A-B250-B12F336A9DF2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ErrorCode"
+              DTS:DTSID="{BA61CDFD-9DF4-476D-BDC9-4AD79F83DED7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ErrorColumn"
+              DTS:DTSID="{4EC55C76-6B81-4851-9019-440792B59520}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{E0931AFC-B027-4077-8087-1F0F3ACFFEDD}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="PackageLogID">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{16EBB1D4-3DF5-49A5-A65B-634AD2C4AE8B}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="RowsInsertedCount">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{42D72911-ABC0-43DB-8FF4-B8993FFB2D60}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="RowsReadCount">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{50E7578E-3AAC-4DC1-9D71-8CE4170D42C1}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="RowsRejectedCount">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\ods"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{CB4E6DBA-72DF-4266-A67B-C3B6D38C83A3}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="ods"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\ods\Error_Data"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Error_Data"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[ods].[CreditCardTransactions_Errors]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\ods\Error_Data.Connections[OleDbConnection]"
+                  connectionManagerID="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[LocalHost.CreditCardDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].Columns[ErrorCode]"
+                      cachedDataType="i4"
+                      cachedName="ErrorCode"
+                      externalMetadataColumnId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[ErrorCode]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]" />
+                    <inputColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].Columns[ErrorColumn]"
+                      cachedDataType="i4"
+                      cachedName="ErrorColumn"
+                      externalMetadataColumnId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[ErrorColumn]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[ErrorCode]"
+                      dataType="i4"
+                      name="ErrorCode" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[ErrorColumn]"
+                      dataType="i4"
+                      name="ErrorColumn" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[Unnamed: 0]"
+                      codePage="1252"
+                      dataType="text"
+                      name="Unnamed: 0" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[trans_date_trans_time]"
+                      codePage="1252"
+                      dataType="text"
+                      name="trans_date_trans_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[cc_num]"
+                      codePage="1252"
+                      dataType="text"
+                      name="cc_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[merchant]"
+                      codePage="1252"
+                      dataType="text"
+                      name="merchant" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[category]"
+                      codePage="1252"
+                      dataType="text"
+                      name="category" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[amt]"
+                      codePage="1252"
+                      dataType="text"
+                      name="amt" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[first]"
+                      codePage="1252"
+                      dataType="text"
+                      name="first" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[last]"
+                      codePage="1252"
+                      dataType="text"
+                      name="last" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[gender]"
+                      codePage="1252"
+                      dataType="text"
+                      name="gender" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[street]"
+                      codePage="1252"
+                      dataType="text"
+                      name="street" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[city]"
+                      codePage="1252"
+                      dataType="text"
+                      name="city" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[state]"
+                      codePage="1252"
+                      dataType="text"
+                      name="state" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[zip]"
+                      codePage="1252"
+                      dataType="text"
+                      name="zip" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[lat]"
+                      codePage="1252"
+                      dataType="text"
+                      name="lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[long]"
+                      codePage="1252"
+                      dataType="text"
+                      name="long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[city_pop]"
+                      codePage="1252"
+                      dataType="text"
+                      name="city_pop" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[job]"
+                      codePage="1252"
+                      dataType="text"
+                      name="job" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[dob]"
+                      codePage="1252"
+                      dataType="text"
+                      name="dob" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[trans_num]"
+                      codePage="1252"
+                      dataType="text"
+                      name="trans_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[unix_time]"
+                      codePage="1252"
+                      dataType="text"
+                      name="unix_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[merch_lat]"
+                      codePage="1252"
+                      dataType="text"
+                      name="merch_lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[merch_long]"
+                      codePage="1252"
+                      dataType="text"
+                      name="merch_long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[is_fraud]"
+                      codePage="1252"
+                      dataType="text"
+                      name="is_fraud" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Error_Data.Inputs[OLE DB Destination Input].ExternalColumns[merch_zipcode]"
+                      codePage="1252"
+                      dataType="text"
+                      name="merch_zipcode" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\ods\Error_Data.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\ods\Error_Data.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\ods\Error_Data.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\ods\Error_Data.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\ods\Error_Data.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\ods\Error_Data.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\ods\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\ods\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\ods\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[Unnamed  0]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Unnamed  0]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[Unnamed  0]"
+                      name="Unnamed  0"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_date_trans_time]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[trans_date_trans_time]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_date_trans_time]"
+                      name="trans_date_trans_time"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[cc_num]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[cc_num]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[cc_num]"
+                      name="cc_num"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merchant]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merchant]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merchant]"
+                      name="merchant"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[category]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[category]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[category]"
+                      name="category"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[amt]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[amt]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[amt]"
+                      name="amt"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[first]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[first]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[first]"
+                      name="first"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[last]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[last]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[last]"
+                      name="last"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[gender]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[gender]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[gender]"
+                      name="gender"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[street]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[street]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[street]"
+                      name="street"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[city]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city]"
+                      name="city"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[state]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[state]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[state]"
+                      name="state"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[zip]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[zip]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[zip]"
+                      name="zip"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[lat]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[lat]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[lat]"
+                      name="lat"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[long]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[long]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[long]"
+                      name="long"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city_pop]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[city_pop]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city_pop]"
+                      name="city_pop"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[job]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[job]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[job]"
+                      name="job"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[dob]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[dob]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[dob]"
+                      name="dob"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_num]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[trans_num]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_num]"
+                      name="trans_num"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[unix_time]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[unix_time]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[unix_time]"
+                      name="unix_time"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_lat]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_lat]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_lat]"
+                      name="merch_lat"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_long]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_long]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_long]"
+                      name="merch_long"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[is_fraud]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_fraud]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[is_fraud]"
+                      name="is_fraud"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_zipcode]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="RedirectRow"
+                      externalMetadataColumnId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_zipcode]"
+                      length="50"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_zipcode]"
+                      name="merch_zipcode"
+                      truncationRowDisposition="RedirectRow">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Unnamed  0]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Unnamed  0" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[trans_date_trans_time]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="trans_date_trans_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[cc_num]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="cc_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merchant]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merchant" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[category]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="category" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[amt]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="amt" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[first]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="first" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[last]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="last" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[gender]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="gender" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[street]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="street" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[city]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="city" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[state]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="state" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[zip]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="zip" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[lat]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[long]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[city_pop]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="city_pop" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[job]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="job" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[dob]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="dob" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[trans_num]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="trans_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[unix_time]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="unix_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_lat]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_long]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_fraud]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="is_fraud" />
+                    <externalMetadataColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[merch_zipcode]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_zipcode" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\ods\OLE DB Destination 1"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination 1"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[ods].[CreditCardTransactions]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\ods\OLE DB Destination 1.Connections[OleDbConnection]"
+                  connectionManagerID="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[LocalHost.CreditCardDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[Unnamed  0]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Unnamed  0"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Unnamed  0]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[Unnamed  0]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[trans_date_trans_time]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="trans_date_trans_time"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[trans_date_trans_time]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_date_trans_time]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[cc_num]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="cc_num"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[cc_num]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[cc_num]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[merchant]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="merchant"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merchant]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merchant]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[category]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="category"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[category]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[category]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[amt]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="amt"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[amt]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[amt]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[first]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="first"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[first]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[first]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[last]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="last"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[last]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[last]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[gender]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="gender"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[gender]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[gender]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[street]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="street"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[street]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[street]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="city"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[city]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[state]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="state"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[state]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[state]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[zip]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="zip"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[zip]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[zip]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[lat]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="lat"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[lat]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[lat]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[long]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="long"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[long]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[long]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[city_pop]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="city_pop"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[city_pop]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[city_pop]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[job]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="job"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[job]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[job]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[dob]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="dob"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[dob]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[dob]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[trans_num]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="trans_num"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[trans_num]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[trans_num]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[unix_time]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="unix_time"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[unix_time]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[unix_time]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[merch_lat]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="merch_lat"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_lat]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_lat]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[merch_long]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="merch_long"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_long]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_long]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[is_fraud]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="is_fraud"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[is_fraud]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[is_fraud]" />
+                    <inputColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[merch_zipcode]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="merch_zipcode"
+                      externalMetadataColumnId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_zipcode]"
+                      lineageId="Package\ods\Flat File Source.Outputs[Flat File Source Output].Columns[merch_zipcode]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Unnamed  0]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="Unnamed  0" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[trans_date_trans_time]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="trans_date_trans_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[cc_num]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="cc_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merchant]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merchant" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[category]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="category" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[amt]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="amt" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[first]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="first" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[last]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="last" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[gender]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="gender" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[street]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="street" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[city]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="city" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[state]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="state" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[zip]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="zip" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[lat]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[long]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[city_pop]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="city_pop" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[job]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="job" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[dob]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="dob" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[trans_num]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="trans_num" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[unix_time]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="unix_time" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_lat]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_lat" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_long]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_long" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[is_fraud]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="is_fraud" />
+                    <externalMetadataColumn
+                      refId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[merch_zipcode]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="merch_zipcode" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\ods\OLE DB Destination 1.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\ods\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\ods\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\ods\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\ods\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\ods.Paths[Flat File Source Error Output]"
+              endId="Package\ods\Error_Data.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Error Output"
+              startId="Package\ods\Flat File Source.Outputs[Flat File Source Error Output]" />
+            <path
+              refId="Package\ods.Paths[Flat File Source Output]"
+              endId="Package\ods\OLE DB Destination 1.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\ods\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL - Clean and Insert Errors"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{77EBAAE4-2FD2-45FC-B48C-765499496E12}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL - Clean and Insert Errors"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+          SQLTask:SqlStatementSource="WITH SplitStage1 AS (&#xA;    SELECT &#xA;        [ErrorCode],&#xA;        CAST('&lt;x&gt;' + REPLACE([Flat File Source Error Output Column], ',', '&lt;/x&gt;&lt;x&gt;') + '&lt;/x&gt;' AS XML) AS XMLData&#xA;    FROM dbo.Error_Data&#xA;),&#xA;ParsedRows AS (&#xA;    SELECT &#xA;        XMLData.value('(/x)[1]', 'VARCHAR(MAX)') AS c1,&#xA;        XMLData.value('(/x)[2]', 'VARCHAR(MAX)') AS c2,&#xA;        XMLData.value('(/x)[3]', 'VARCHAR(MAX)') AS c3,&#xA;        XMLData.value('(/x)[4]', 'VARCHAR(MAX)') AS c4,&#xA;        XMLData.value('(/x)[5]', 'VARCHAR(MAX)') AS c5,&#xA;        XMLData.value('(/x)[6]', 'VARCHAR(MAX)') AS c6,&#xA;        XMLData.value('(/x)[7]', 'VARCHAR(MAX)') AS c7,&#xA;        XMLData.value('(/x)[8]', 'VARCHAR(MAX)') AS c8,&#xA;        XMLData.value('(/x)[9]', 'VARCHAR(MAX)') AS c9,&#xA;        XMLData.value('(/x)[10]', 'VARCHAR(MAX)') AS c10,&#xA;        XMLData.value('(/x)[11]', 'VARCHAR(MAX)') AS c11,&#xA;        XMLData.value('(/x)[12]', 'VARCHAR(MAX)') AS c12,&#xA;        XMLData.value('(/x)[13]', 'VARCHAR(MAX)') AS c13,&#xA;        XMLData.value('(/x)[14]', 'VARCHAR(MAX)') AS c14,&#xA;        XMLData.value('(/x)[15]', 'VARCHAR(MAX)') AS c15,&#xA;        XMLData.value('(/x)[16]', 'VARCHAR(MAX)') AS c16,&#xA;        XMLData.value('(/x)[17]', 'VARCHAR(MAX)') AS c17, &#xA;        XMLData.value('(/x)[18]', 'VARCHAR(MAX)') AS c18,&#xA;        XMLData.value('(/x)[19]', 'VARCHAR(MAX)') AS c19,&#xA;        XMLData.value('(/x)[20]', 'VARCHAR(MAX)') AS c20,&#xA;        XMLData.value('(/x)[21]', 'VARCHAR(MAX)') AS c21,&#xA;        XMLData.value('(/x)[22]', 'VARCHAR(MAX)') AS c22,&#xA;        XMLData.value('(/x)[23]', 'VARCHAR(MAX)') AS c23,&#xA;        XMLData.value('(/x)[24]', 'VARCHAR(MAX)') AS c24&#xA;    FROM SplitStage1&#xA;)&#xA;INSERT INTO ods.CreditCardTransactions&#xA;SELECT &#xA;    c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, &#xA;    REPLACE(c17, '/', ' - '), &#xA;    c18, c19, c20, c21, c22, c23, c24&#xA;FROM ParsedRows&#xA;WHERE ISNUMERIC(c1) = 1;&#xA;&#xA;TRUNCATE TABLE dbo.Error_Data;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL - Log Failure"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{E85AC26E-0D89-4BCB-829B-56B200FEDF30}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL - Log Failure"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+          SQLTask:SqlStatementSource="UPDATE audit.ETL_Log&#xA;SET EndTime = GETDATE(),&#xA;    [Status] = 'Failed'&#xA;WHERE LogID = ?;"
+          SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ResultBinding
+            SQLTask:ResultName="0"
+            SQLTask:DtsVariableName="User::PackageLogID" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="0"
+            SQLTask:DtsVariableName="System::PackageID"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="129"
+            SQLTask:ParameterSize="-1" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL - Log Start"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{82E90FD5-29AD-47BF-A67D-6294F40CABB8}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL - Log Start"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+          SQLTask:SqlStatementSource="INSERT INTO audit.ETL_Log (PackageName, StartTime, [Status])&#xA;VALUES (?, GETDATE(), 'Running');&#xA;&#xA;SELECT SCOPE_IDENTITY() AS LogID;"
+          SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ResultBinding
+            SQLTask:ResultName="0"
+            SQLTask:DtsVariableName="User::PackageLogID" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="0"
+            SQLTask:DtsVariableName="System::PackageName"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="129"
+            SQLTask:ParameterSize="-1" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL - Log Success"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{6048AEB2-1247-4FA1-8B59-495EC071D93E}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL - Log Success"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+          SQLTask:SqlStatementSource="UPDATE audit.ETL_Log&#xA;SET EndTime = GETDATE(),&#xA;    [Status] = 'Success',&#xA;    RowsRead = ?,&#xA;    RowsInserted = ?,&#xA;    RowsRejected = ?&#xA;WHERE LogID = ?;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="0"
+            SQLTask:DtsVariableName="User::RowsReadCount"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="3"
+            SQLTask:ParameterSize="-1" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="1"
+            SQLTask:DtsVariableName="User::RowsInsertedCount"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="3"
+            SQLTask:ParameterSize="-1" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="2"
+            SQLTask:DtsVariableName="User::RowsRejectedCount"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="3"
+            SQLTask:ParameterSize="-1" />
+          <SQLTask:ParameterBinding
+            SQLTask:ParameterName="3"
+            SQLTask:DtsVariableName="User::PackageLogID"
+            SQLTask:ParameterDirection="Input"
+            SQLTask:DataType="3"
+            SQLTask:ParameterSize="-1" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL - Truncate ODS"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{712EF001-C66A-4436-ACD2-FCBC4DD4908A}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL - Truncate ODS"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE ods.CreditCardTransactions;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{43BCCEB6-5D42-4945-8D4F-21260BCF826D}"
+      DTS:From="Package\SQL - Truncate ODS"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\ods" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{9FCB346D-F7B6-4B0F-9A2F-57DB22023AA2}"
+      DTS:From="Package\SQL - Log Start"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\SQL - Truncate ODS" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{0D9BD8BB-2B9A-482A-8FF2-F8206A4C12A6}"
+      DTS:From="Package\ods"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 2"
+      DTS:To="Package\SQL - Log Success" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{140DF46B-AD02-4676-A1F0-AA65DE5D893A}"
+      DTS:From="Package\ods"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\SQL - Clean and Insert Errors" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{EEBA8DCA-A1BB-42D4-8FC2-928C6A8D207A}"
+      DTS:From="Package\SQL - Clean and Insert Errors"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 4"
+      DTS:To="Package\SQL - Log Failure" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="95.2,41.6"
+          Id="Package\ods"
+          TopLeft="409.071429430527,179.852941023643" />
+        <NodeLayout
+          Size="216.8,41.6"
+          Id="Package\SQL - Clean and Insert Errors"
+          TopLeft="481.428572453407,289.270587985945" />
+        <NodeLayout
+          Size="159.2,41.6"
+          Id="Package\SQL - Log Failure"
+          TopLeft="177.142857519948,311.99999972652" />
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\SQL - Log Start"
+          TopLeft="138.571428866411,45.8823529009588" />
+        <NodeLayout
+          Size="164.8,41.6"
+          Id="Package\SQL - Log Success"
+          TopLeft="444.285715231482,29.8235293856232" />
+        <NodeLayout
+          Size="173.6,41.6"
+          Id="Package\SQL - Truncate ODS"
+          TopLeft="242.857143374122,103.99999990884" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="329.657143374122,145.59999990884">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="112.480952723071,34.2529411148034"
+              Start="0,0"
+              End="112.480952723071,26.7529411148034">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.2120660793137" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.2120660793137"
+                    Point2="0,20.2120660793137"
+                    Point3="4,20.2120660793137" />
+                  <mssgle:LineSegment
+                    End="108.480952723071,20.2120660793137" />
+                  <mssgle:CubicBezierSegment
+                    Point1="108.480952723071,20.2120660793137"
+                    Point2="112.480952723071,20.2120660793137"
+                    Point3="112.480952723071,24.2120660793137" />
+                  <mssgle:LineSegment
+                    End="112.480952723071,26.7529411148034" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="288.971428866411,66.6823529009588">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="40.6857145077111,37.3176470078812"
+              Start="0,0"
+              End="40.6857145077111,29.8176470078812">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="36.6857145077111,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="36.6857145077111,0"
+                    Point2="40.6857145077111,0"
+                    Point3="40.6857145077111,4" />
+                  <mssgle:LineSegment
+                    End="40.6857145077111,29.8176470078812" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 2]"
+          TopLeft="471.20476276386,179.852941023643">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="55.480952467622,-108.42941163802"
+              Start="0,0"
+              End="55.480952467622,-100.92941163802">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-40.4470976631884" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-40.4470976631884"
+                    Point2="0,-44.4470976631884"
+                    Point3="4,-44.4470976631884" />
+                  <mssgle:LineSegment
+                    End="51.480952467622,-44.4470976631884" />
+                  <mssgle:CubicBezierSegment
+                    Point1="51.480952467622,-44.4470976631884"
+                    Point2="55.480952467622,-44.4470976631884"
+                    Point3="55.480952467622,-48.4470976631884" />
+                  <mssgle:LineSegment
+                    End="55.480952467622,-100.92941163802" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="456.671429430527,221.452941023643">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="133.15714302288,67.817646962302"
+              Start="0,0"
+              End="133.15714302288,60.317646962302">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.908823481151" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,29.908823481151"
+                    Point2="0,33.908823481151"
+                    Point3="4,33.908823481151" />
+                  <mssgle:LineSegment
+                    End="129.15714302288,33.908823481151" />
+                  <mssgle:CubicBezierSegment
+                    Point1="129.15714302288,33.908823481151"
+                    Point2="133.15714302288,33.908823481151"
+                    Point3="133.15714302288,37.908823481151" />
+                  <mssgle:LineSegment
+                    End="133.15714302288,60.317646962302" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="481.428572453407,310.070587985945">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-145.085714933459,22.729411740575"
+              Start="0,0"
+              End="-137.585714933459,22.729411740575">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-68.5428574667295,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-68.5428574667295,0"
+                    Point2="-72.5428574667295,0"
+                    Point3="-72.5428574667295,4" />
+                  <mssgle:LineSegment
+                    End="-72.5428574667295,18.729411740575" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-72.5428574667295,18.729411740575"
+                    Point2="-72.5428574667295,22.729411740575"
+                    Point3="-76.5428574667295,22.729411740575" />
+                  <mssgle:LineSegment
+                    End="-137.585714933459,22.729411740575" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\ods">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\ods\Flat File Source"
+          TopLeft="390.000000830208,40.5294117291803" />
+        <NodeLayout
+          Size="129.6,41.6"
+          Id="Package\ods\Error_Data"
+          TopLeft="614.090910398148,135.213903624795" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\ods\OLE DB Destination 1"
+          TopLeft="342.857143586996,201.882352764219" />
+        <EdgeLayout
+          Id="Package\ods.Paths[Flat File Source Output]"
+          TopLeft="465.200000830208,82.1294117291803">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-32.7428572432119,119.752941035038"
+              Start="0,0"
+              End="-32.7428572432119,112.252941035038">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,55.8764705175192" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,55.8764705175192"
+                    Point2="0,59.8764705175192"
+                    Point3="-4,59.8764705175192" />
+                  <mssgle:LineSegment
+                    End="-28.7428572432119,59.8764705175192" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-28.7428572432119,59.8764705175192"
+                    Point2="-32.7428572432119,59.8764705175192"
+                    Point3="-32.7428572432119,63.8764705175192" />
+                  <mssgle:LineSegment
+                    End="-32.7428572432119,112.252941035038" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\ods.Paths[Flat File Source Error Output]"
+          TopLeft="488.933334163541,82.1294117291803">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="189.957576234606,53.0844918956149"
+              Start="0,0"
+              End="189.957576234606,45.5844918956149">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.5690672333761" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.5690672333761"
+                    Point2="0,21.5690672333761"
+                    Point3="4,21.5690672333761" />
+                  <mssgle:LineSegment
+                    End="185.957576234606,21.5690672333761" />
+                  <mssgle:CubicBezierSegment
+                    Point1="185.957576234606,21.5690672333761"
+                    Point2="189.957576234606,21.5690672333761"
+                    Point3="189.957576234606,25.5690672333761" />
+                  <mssgle:LineSegment
+                    End="189.957576234606,45.5844918956149" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="31.352401398553,26.5690672333761,127.2527734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\ods\Error_Data">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\ods\OLE DB Destination 1">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

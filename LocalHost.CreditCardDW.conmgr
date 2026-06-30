@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.CreditCardDW"
+  DTS:DTSID="{FD49FA02-3DA5-4532-9120-AA8EF9068D99}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=CreditCardDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Credit_Card_ETL-{FD49FA02-3DA5-4532-9120-AA8EF9068D99}LocalHost.CreditCardDW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
